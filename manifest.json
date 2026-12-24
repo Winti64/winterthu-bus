@@ -1,1 +1,18 @@
-{"name": "Winterthur Bus Offline", "short_name": "Winti Bus", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f2f6f3", "theme_color": "#176b50", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
+{
+  "name": "Winterthur Bus Offline",
+  "short_name": "Winti Bus",
+  "description": "Offline-Fahrplan für die Stadtbusse in Winterthur mit Haltestellen, Abfahrtszeiten und Favoriten.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f3",
+  "theme_color": "#176b50",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
