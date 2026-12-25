@@ -1,21 +1,33 @@
-
 {
+  "id": "./index.html",
   "name": "Winterthur Bus Offline",
   "short_name": "Winti Bus",
   "description": "Offline-Fahrplan der Stadtbusse Winterthur",
   "lang": "de-CH",
-  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "scope": "./",
-  "start_url": "./index.html",
-  "background_color": "#ffffff",
-  "theme_color": "#cc2015",
+  "background_color": "#fff5f5",
+  "theme_color": "#c8102e",
   "icons": [
     {
-      "src": "./icon.svg",
-      "type": "image/svg+xml",
-      "sizes": "any"
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
